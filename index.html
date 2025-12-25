@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kopi Simbah | Tradisi dalam Setiap Tetes</title>
+    <!-- Tailwind Output CSS -->
+    <link rel="stylesheet" href="./dist/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="bg-stone-50 text-stone-900 antialiased">
+    <!-- =================== Navbar =================== -->
+
+    <nav class="fixed top-0 w-full z-50">
+      <div
+        class="relative bg-stone-50/80 backdrop-blur-md border-b border-stone-200/50 z-20"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+          <div class="flex justify-between items-center h-20">
+            <div class="flex-shrink-0">
+              <a
+                href="#"
+                class="text-xl font-bold tracking-tighter text-amber-900 italic font-serif"
+              >
+                KOPI <span class="text-amber-500">SIMBAH</span>
+              </a>
+            </div>
+
+            <div
+              class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide"
+            >
+              <a href="#filosofi" class="hover:text-amber-900 transition-colors"
+                >Filosofi</a
+              >
+              <a href="#menu" class="hover:text-amber-900 transition-colors"
+                >Menu</a
+              >
+              <a href="#testi" class="hover:text-amber-900 transition-colors"
+                >Testimoni</a
+              >
+              <a href="#lokasi" class="hover:text-amber-900 transition-colors"
+                >Lokasi</a
+              >
+            </div>
+
+            <div class="hidden md:block">
+              <a
+                href="#order"
+                class="bg-amber-900 text-stone-50 px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-stone-800 transition-all duration-300 shadow-sm"
+              >
+                Pesan Online
+              </a>
+            </div>
+
+            <div class="md:hidden flex items-center">
+              <button
+                id="mobile-menu-button"
+                class="text-amber-900 focus:outline-none"
+              >
+                <svg
+                  id="hamburger-icon"
+                  class="w-7 h-7"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M4 6h16M4 12h16m-7 6h7"
+                  ></path>
+                </svg>
+                <svg
+                  id="close-icon"
+                  class="w-7 h-7 hidden"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M6 18L18 6M6 6l12 12"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        id="mobile-menu"
+        class="top-24 -translate-y-[450px] md:hidden bg-stone-50 border-b fixed left-1/2 -translate-x-1/2 w-11/12 border-stone-200 shadow-xl rounded-xl transition-all duration-500 z-10"
+      >
+        <div class="px-6 pt-2 pb-6 space-y-4 flex flex-col text-center">
+          <a
+            href="#filosofi"
+            class="block text-base font-medium text-stone-900 hover:text-amber-900 border-b border-stone-100 py-2 hover:bg-stone-100 rounded-full"
+            >Filosofi</a
+          >
+          <a
+            href="#menu"
+            class="block text-base font-medium text-stone-900 hover:text-amber-900 border-b border-stone-100 py-2 hover:bg-stone-100 rounded-full"
+            >Menu</a
+          >
+          <a
+            href="#testi"
+            class="block text-base font-medium text-stone-900 hover:text-amber-900 border-b border-stone-100 py-2 hover:bg-stone-100 rounded-full"
+            >Testimoni</a
+          >
+          <a
+            href="#lokasi"
+            class="block text-base font-medium text-stone-900 hover:text-amber-900 border-b border-stone-100 py-2 hover:bg-stone-100 rounded-full"
+            >Lokasi</a
+          >
+          <div class="pt-4 justify-items-center">
+            <a
+              href="#order"
+              class="block w-full text-center bg-amber-900 text-white px-6 py-3 rounded-full font-bold hover:bg-amber-500"
+            >
+              Pesan Online
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- =================== Hero Section =============== -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div class="order-2 lg:order-1 space-y-8">
+            <div
+              class="inline-block px-4 py-1 rounded-full border border-text-amber-900/20 bg-text-amber-900/5 text-amber-900 text-xs font-bold tracking-widest uppercase"
+            >
+              Authentic Traditional Coffee
+            </div>
+
+            <h1
+              class="text-5xl lg:text-7xl font-bold tracking-tight leading-[1.1]"
+            >
+              Kehangatan Tradisi di
+              <span class="text-amber-900 italic font-serif"
+                >Setiap Cangkir.</span
+              >
+            </h1>
+
+            <p class="text-lg text-stone-600 leading-relaxed max-w-lg">
+              Menghidupkan kembali racikan kopi warisan Simbah. Dipetik dari
+              kebun terbaik, disangrai dengan hati, dan disajikan untuk Anda
+              yang menghargai keaslian rasa.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 pt-4">
+              <a href="#menu">
+                <button
+                  class="text-white bg-amber-900 px-8 py-4 rounded-xl font-semibold hover:scale-[1.02] active:scale-95 transition-all shadow-xl shadow-text-amber-900/20"
+                >
+                  Jelajahi Menu
+                </button>
+              </a>
+
+              <a href="#filosofi">
+                <button
+                  class="group flex items-center gap-2 px-8 py-4 font-semibold text-stone-900"
+                >
+                  Cerita Kami
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5 group-hover:translate-x-1 transition-transform"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17 8l4 4m0 0l-4 4m4-4H3"
+                    />
+                  </svg>
+                </button>
+              </a>
+            </div>
+
+            <div class="pt-8 flex items-center gap-8 border-t border-stone-200">
+              <div>
+                <p class="text-2xl font-bold">100%</p>
+                <p class="text-xs text-stone-500 uppercase tracking-widest">
+                  Arabica Organik
+                </p>
+              </div>
+              <div class="w-px h-10 bg-stone-200"></div>
+              <div>
+                <p class="text-2xl font-bold">1984</p>
+                <p class="text-xs text-stone-500 uppercase tracking-widest">
+                  Resep Warisan
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-1 lg:order-2 relative group">
+            <div
+              class="absolute -inset-4 bg-text-amber-900/5 rounded-3xl -rotate-2 group-hover:rotate-0 transition-transform duration-500"
+            ></div>
+
+            <div
+              class="relative h-[400px] lg:h-[600px] w-full rounded-2xl overflow-hidden shadow-2xl"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=1200"
+                alt="Kopi Simbah Authentic"
+                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+                loading="lazy"
+              />
+            </div>
+
+            <div
+              class="absolute bottom-8 -left-8 bg-white/90 backdrop-blur p-6 rounded-xl shadow-xl hidden md:block border border-stone-100"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 bg-text-amber-900 rounded-full flex items-center justify-center text-amber-900"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-6 w-6"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-stone-900">
+                    Freshly Roasted
+                  </p>
+                  <p class="text-xs text-stone-500">Disangrai setiap pagi</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================ Filosofi Section =============== -->
+    <section
+      id="filosofi"
+      class="py-24 bg-amber-50 text-stone-900 border-t border-amber-100"
+    >
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="lg:grid lg:grid-cols-2 lg:gap-20 items-center">
+          <div class="relative group">
+            <div
+              class="absolute inset-0 bg-amber-900/35 -rotate-6 rounded-3xl z-0 group-hover:rotate-0 transition-transform duration-500"
+            ></div>
+            <div
+              class="relative w-full h-[450px] lg:h-[600px] rounded-3xl overflow-hidden shadow-2xl z-10"
+            >
+              <img
+                src="https://plus.unsplash.com/premium_photo-1670758291967-25ed2e90f21e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YmlqaSUyMGtvcGl8ZW58MHx8MHx8fDA%3D"
+                alt="Biji Kopi Tradisional"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/75 to-transparent flex items-end p-8 text-white"
+              >
+                <div>
+                  <p class="text-2xl font-bold">Kualitas Terjaga</p>
+                  <p class="text-sm">Dari kebun hingga cangkir Anda.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h2
+              class="text-xs font-bold tracking-[0.2em] text-amber-900 uppercase mb-4 mt-12 lg:mt-0"
+            >
+              Jiwa di Balik Setiap Seduhan
+            </h2>
+            <h3
+              class="text-4xl lg:text-5xl font-bold tracking-tight leading-[1.2] mb-8"
+            >
+              Warisan Rasa,
+              <span class="text-amber-900 italic font-serif"
+                >Amanat Simbah.</span
+              >
+            </h3>
+            <p class="text-lg text-stone-700 leading-relaxed mb-6">
+              Kopi Simbah lahir dari sebuah amanat sederhana: menjaga keaslian
+              rasa dan menghormati proses. Sejak tahun 1984, Simbah kami selalu
+              percaya bahwa kopi bukan sekadar minuman, melainkan sebuah
+              jembatan silaturahmi, pengantar cerita, dan teman setia di setiap
+              perjalanan hidup.
+            </p>
+            <p class="text-lg text-stone-700 leading-relaxed mb-8">
+              Filosofi kami berakar pada pemilihan biji kopi terbaik dari tanah
+              Jawa, disangrai dengan metode tradisional yang telah teruji,
+              hingga menghasilkan aroma dan cita rasa yang kaya. Setiap tetes
+              adalah cerminan ketulusan dan dedikasi kami untuk menghadirkan
+              pengalaman kopi yang tak terlupakan.
+            </p>
+            <a
+              href="#"
+              class="inline-flex items-center group text-amber-900 font-semibold border-b border-amber-900 hover:border-b-2 transition-all pb-1"
+            >
+              Pelajari Lebih Lanjut
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-4 w-4 ml-2 group-hover:translate-x-1 transition-transform"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 5l7 7-7 7"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== Menu Section =================== -->
+    <section id="menu" class="py-24 bg-stone-50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6"
+        >
+          <div class="max-w-xl">
+            <h2
+              class="text-xs font-bold tracking-[0.2em] text-amber-900 uppercase mb-4"
+            >
+              Kurasi Terbaik
+            </h2>
+            <h3 class="text-4xl lg:text-5xl font-bold tracking-tight">
+              Menu
+              <span class="text-amber-900 italic font-serif">Signature</span>
+              Kami
+            </h3>
+          </div>
+          <p class="text-stone-500 max-w-xs text-sm leading-relaxed">
+            Dipilih dari biji kopi pilihan dengan teknik penyeduhan yang dijaga
+            kualitasnya secara turun-temurun.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+          <div
+            class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 border border-stone-100 relative"
+          >
+            <div class="h-72 overflow-hidden">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1675435644687-562e8042b9db?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a29waXxlbnwwfHwwfHx8MA%3D%3D"
+                alt="Kopi Susu Simbah"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+              />
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-xl font-bold tracking-tight text-stone-900">
+                  Kopi Susu Simbah
+                </h4>
+                <span class="text-amber-900 font-bold">28k</span>
+              </div>
+              <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                Perpaduan espresso arabika, susu segar, dan gula aren organik
+                rahasia Simbah.
+              </p>
+
+              <div class="flex items-center justify-between">
+                <span
+                  class="text-[10px] font-bold uppercase tracking-widest text-stone-400 px-4 py-1 rounded-full border border-text-amber-900/20"
+                  >Best Seller</span
+                >
+                <button
+                  class="bg-amber-900 text-white p-3 rounded-xl hover:bg-stone-800 transition-colors shadow-lg shadow-amber-900/10"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 4v16m8-8H4"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 border border-stone-100 relative"
+          >
+            <div class="h-72 overflow-hidden">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1754254846181-f9cc7a3a7d07?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8a29waSUyMG1hbnVhbCUyMGJyZXd8ZW58MHx8MHx8fDA%3D"
+                alt="Manual Brew"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+              />
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-xl font-bold tracking-tight text-stone-900">
+                  Manual Brew V60
+                </h4>
+                <span class="text-amber-900 font-bold">32k</span>
+              </div>
+              <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                Single origin pilihan dengan teknik tuang perlahan untuk
+                mengeluarkan notes buah dan bunga.
+              </p>
+
+              <div class="flex items-center justify-between">
+                <span
+                  class="text-[10px] font-bold uppercase tracking-widest text-stone-400 px-4 py-1 rounded-full border border-text-amber-900/20"
+                  >Light Body</span
+                >
+                <button
+                  class="bg-amber-900 text-white p-3 rounded-xl hover:bg-stone-800 transition-colors shadow-lg shadow-amber-900/10"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 4v16m8-8H4"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 border border-stone-100 relative"
+          >
+            <div class="h-72 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1572286258217-40142c1c6a70?auto=format&fit=crop&q=80&w=800"
+                alt="Klepon Latte"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+              />
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-xl font-bold tracking-tight text-stone-900">
+                  Klepon Latte
+                </h4>
+                <span class="text-amber-900 font-bold">35k</span>
+              </div>
+              <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                Sensasi rasa kue tradisional klepon dalam secangkir kopi susu
+                lembut. Unik & otentik.
+              </p>
+
+              <div class="flex items-center justify-between">
+                <span
+                  class="text-[10px] font-bold uppercase tracking-widest text-stone-400 px-4 py-1 rounded-full border border-text-amber-900/20"
+                  >Seasonal</span
+                >
+                <button
+                  class="bg-amber-900 text-white p-3 rounded-xl hover:bg-stone-800 transition-colors shadow-lg shadow-amber-900/10"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 4v16m8-8H4"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 border border-stone-100 relative"
+          >
+            <div class="h-72 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1562878424-0da674456d33?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGNvbGQlMjBicmV3fGVufDB8fDB8fHww"
+                alt="Es Kopi Hitam"
+                class="w-full h-full object-cover object-[center_33%] group-hover:scale-110 transition-transform duration-700"
+              />
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-xl font-bold tracking-tight text-stone-900">
+                  Cold Brew Simbah
+                </h4>
+                <span class="text-amber-900 font-bold">25k</span>
+              </div>
+              <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                Kopi hitam yang diekstrak dingin selama 12 jam untuk rasa yang
+                halus dan tidak asam.
+              </p>
+              <div class="flex items-center justify-between">
+                <span
+                  class="text-[10px] font-bold uppercase tracking-widest text-stone-400 px-4 py-1 rounded-full border border-text-amber-900/20"
+                  >Bold & Smooth</span
+                >
+                <button
+                  class="bg-amber-900 text-white p-3 rounded-xl hover:bg-stone-800 transition-colors shadow-lg shadow-amber-900/10"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 4v16m8-8H4"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 border border-stone-100 relative"
+          >
+            <div class="h-72 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=800"
+                alt="Croissant Butter"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+              />
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-xl font-bold tracking-tight text-stone-900">
+                  Butter Croissant
+                </h4>
+                <span class="text-amber-900 font-bold">22k</span>
+              </div>
+              <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                Pastry renyah dengan lapisan butter premium. Teman terbaik untuk
+                kopi panas Anda.
+              </p>
+              <div class="flex items-center justify-between">
+                <span
+                  class="text-[10px] font-bold uppercase tracking-widest text-stone-400 px-4 py-1 rounded-full border border-text-amber-900/20"
+                  >Freshly Baked</span
+                >
+                <button
+                  class="bg-amber-900 text-white p-3 rounded-xl hover:bg-stone-800 transition-colors shadow-lg shadow-amber-900/10"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 4v16m8-8H4"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 border border-stone-100 relative"
+          >
+            <div class="h-72 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&q=80&w=800"
+                alt="Matcha Latte"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+              />
+            </div>
+            <div class="p-8">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-xl font-bold tracking-tight text-stone-900">
+                  Matcha Pure
+                </h4>
+                <span class="text-amber-900 font-bold">30k</span>
+              </div>
+              <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                Teh hijau Jepang kualitas tertinggi yang dipadu dengan susu
+                lembut khas Kopi Simbah.
+              </p>
+              <div class="flex items-center justify-between">
+                <span
+                  class="text-[10px] font-bold uppercase tracking-widest text-stone-400 px-4 py-1 rounded-full border border-text-amber-900/20"
+                  >Non-Coffee</span
+                >
+                <button
+                  class="bg-amber-900 text-white p-3 rounded-xl hover:bg-stone-800 transition-colors shadow-lg shadow-amber-900/10"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 4v16m8-8H4"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================ Testimonial Section =============== -->
+    <section id="testi" class="py-24 bg-amber-50 border-b border-amber-100">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <h2
+            class="text-xs font-bold tracking-[0.2em] text-amber-900 uppercase mb-4"
+          >
+            Suara Mereka
+          </h2>
+          <h3 class="text-4xl font-bold tracking-tight">
+            Apa yang Mereka Rasakan di
+            <span class="text-amber-900 italic font-serif">Kopi Simbah?</span>
+          </h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-10 rounded-[2.5rem] shadow-sm border border-amber-100 flex flex-col justify-between hover:shadow-md transition-shadow"
+          >
+            <div>
+              <div class="flex text-amber-500 mb-6">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+              </div>
+              <p class="text-stone-700 italic leading-relaxed mb-8">
+                "Kopi Susu Gula Arennya bener-bener beda. Manisnya pas, rasa
+                kopinya tetep bold. Vibes tempatnya bikin betah lama-lama."
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <img
+                src="https://i.pravatar.cc/150?u=1"
+                class="w-12 h-12 rounded-full border-2 border-amber-900/10"
+                alt="Customer"
+              />
+              <div>
+                <p class="font-bold text-stone-900">Dimas Pratama</p>
+                <p class="text-xs text-stone-400 uppercase tracking-widest">
+                  Arsitek
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-10 rounded-[2.5rem] shadow-sm border border-amber-100 flex flex-col justify-between hover:shadow-md transition-shadow lg:mt-8"
+          >
+            <div>
+              <div class="flex text-amber-500 mb-6">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+              </div>
+              <p class="text-stone-700 italic leading-relaxed mb-8">
+                "Manual brew-nya juara. Baristanya ramah banget mau jelasin
+                asal-usul biji kopinya. Sangat rekomen buat coffee enthusiast!"
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <img
+                src="https://i.pravatar.cc/150?u=2"
+                class="w-12 h-12 rounded-full border-2 border-amber-900/10"
+                alt="Customer"
+              />
+              <div>
+                <p class="font-bold text-stone-900">Sarah Amelia</p>
+                <p class="text-xs text-stone-400 uppercase tracking-widest">
+                  Food Blogger
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-10 rounded-[2.5rem] shadow-sm border border-amber-100 flex flex-col justify-between hover:shadow-md transition-shadow"
+          >
+            <div>
+              <div class="flex text-amber-500 mb-6">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  />
+                </svg>
+              </div>
+              <p class="text-stone-700 italic leading-relaxed mb-8">
+                "Nggak cuma kopinya, Klepon Lattenya itu lho... bener-bener
+                kayak makan kue tapi diminum. Kreatif banget!"
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <img
+                src="https://i.pravatar.cc/150?u=3"
+                class="w-12 h-12 rounded-full border-2 border-amber-900/10"
+                alt="Customer"
+              />
+              <div>
+                <p class="font-bold text-stone-900">Rian Hidayat</p>
+                <p class="text-xs text-stone-400 uppercase tracking-widest">
+                  Karyawan Swasta
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================ Location Section ================= -->
+    <section id="lokasi" class="py-24 bg-stone-50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div
+          class="bg-white rounded-[3rem] overflow-hidden shadow-sm border border-stone-100 grid grid-cols-1 lg:grid-cols-2"
+        >
+          <div class="p-12 lg:p-20 flex flex-col justify-center">
+            <h2
+              class="text-xs font-bold tracking-[0.2em] text-amber-900 uppercase mb-4"
+            >
+              Mampir Sejenak
+            </h2>
+            <h3 class="text-4xl font-bold tracking-tight mb-8">
+              Temukan Kami di <br /><span
+                class="text-amber-900 italic font-serif"
+                >Sudut Kota.</span
+              >
+            </h3>
+
+            <div class="space-y-8">
+              <div class="flex gap-4">
+                <div
+                  class="flex-shrink-0 w-10 h-10 bg-amber-50 rounded-full flex items-center justify-center text-amber-900"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-stone-900">Alamat</p>
+                  <p class="text-stone-500 text-sm leading-relaxed">
+                    Jl. Tradisi No. 12, Area Heritage, Yogyakarta, Indonesia.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div
+                  class="flex-shrink-0 w-10 h-10 bg-amber-50 rounded-full flex items-center justify-center text-amber-900"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-bold text-stone-900">Jam Operasional</p>
+                  <p class="text-stone-500 text-sm italic">
+                    Setiap Hari: 08.00 — 22.00 WIB
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-12 flex flex-col sm:flex-row gap-4">
+              <a
+                href="https://maps.google.com"
+                target="_blank"
+                class="bg-amber-900 text-white px-8 py-4 rounded-full text-sm font-semibold hover:bg-amber-500 transition-all shadow-lg shadow-amber-900/20 flex flex-row items-center justify-center gap-2"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                  />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                  />
+                </svg>
+                Buka Maps
+              </a>
+              <a
+                href="https://maps.google.com"
+                target="_blank"
+                class="border border-green-500 text-green-600 px-8 py-4 rounded-full text-sm font-semibold hover:bg-green-500 hover:text-white transition-all shadow-lg shadow-amber-900/20 flex flex-row items-center justify-center gap-2"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-whatsapp inline-block"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"
+                  />
+                </svg>
+                Hubungi kami
+              </a>
+            </div>
+          </div>
+
+          <div class="relative h-[400px] lg:h-auto overflow-hidden group">
+            <img
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=1200"
+              alt="Kopi Simbah Storefront"
+              class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-700"
+            />
+            <div
+              class="absolute inset-0 bg-amber-900/10 mix-blend-multiply"
+            ></div>
+
+            <div
+              class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-md p-6 rounded-2xl shadow-2xl text-center min-w-[200px] border border-white/50"
+            >
+              <p
+                class="text-xs font-bold text-amber-900 uppercase tracking-widest mb-1"
+              >
+                Suasana
+              </p>
+              <p class="text-stone-900 font-medium italic">"Tenang & Hangat"</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================ Footer ================= -->
+    <footer class="bg-stone-900 text-stone-400 py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+          <div class="md:col-span-2">
+            <h4
+              class="text-white text-xl font-bold tracking-tighter mb-6 italic font-serif"
+            >
+              KOPI <span class="text-amber-500">SIMBAH</span>
+            </h4>
+            <p class="max-w-sm leading-relaxed mb-8">
+              Membawa kehangatan resep warisan ke dalam cangkir modern. Setiap
+              biji bercerita, setiap tegukan adalah tradisi.
+            </p>
+            <div class="flex gap-4">
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full border border-stone-700 flex items-center justify-center hover:text-white hover:border-white transition-all"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-whatsapp inline-block"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"
+                  />
+                </svg>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full border border-stone-700 flex items-center justify-center hover:text-white hover:border-white transition-all"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-instagram"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                  />
+                </svg>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full border border-stone-700 flex items-center justify-center hover:text-white hover:border-white transition-all"
+              >
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h5 class="text-white font-semibold mb-6">Navigasi</h5>
+            <ul class="space-y-4 text-sm">
+              <li>
+                <a
+                  href="#filosofi"
+                  class="hover:text-amber-500 transition-colors"
+                  >Filosofi</a
+                >
+              </li>
+              <li>
+                <a href="#menu" class="hover:text-amber-500 transition-colors"
+                  >Menu Signature</a
+                >
+              </li>
+              <li>
+                <a href="#testi" class="hover:text-amber-500 transition-colors"
+                  >Testimoni</a
+                >
+              </li>
+              <li>
+                <a href="#lokasi" class="hover:text-amber-500 transition-colors"
+                  >Lokasi Kedai</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h5 class="text-white font-semibold mb-6">Bantuan</h5>
+            <ul class="space-y-4 text-sm">
+              <li>
+                <a href="#" class="hover:text-amber-500 transition-colors"
+                  >Kontak Kami</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-amber-500 transition-colors"
+                  >Syarat & Ketentuan</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-amber-500 transition-colors"
+                  >Kebijakan Privasi</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="pt-8 border-t border-stone-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs tracking-widest uppercase"
+        >
+          <p>© 2025 KOPI SIMBAH. ALL RIGHTS RESERVED.</p>
+          <p>Dibuat dengan ❤️ untuk Pecinta Kopi.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+  <script src="./src/script.js"></script>
+</html>
